@@ -29,9 +29,13 @@ bun run build      # dist/client (assets) + dist/portfolio/index.js (Worker)
 `src/worker/index.ts` serves the site assets and a small `/api/contact`
 endpoint (validation only — the contact block links to email instead).
 
-## Source
+## Source and GitHub Pages
 
-https://github.com/towbeedaniels/oluwatobi-daniels-portfolio
+https://github.com/towbeedaniels/Oluwatobi
+
+A push to `master` runs `.github/workflows/deploy-pages.yml`. The workflow
+builds with `bun run build:pages` (base path `/Oluwatobi/`) and publishes
+`dist/client` to GitHub Pages at https://towbeedaniels.github.io/Oluwatobi/.
 
 ## Deploy with Freebuff Sites
 

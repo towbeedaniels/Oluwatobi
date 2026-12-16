@@ -2,6 +2,7 @@ import { ArrowUpRight, Printer } from 'lucide-react'
 
 import { site } from '../../data/site'
 import { Lines } from '../components/motion'
+import { asset } from '../lib/asset'
 
 export function Contact() {
   return (
@@ -18,7 +19,7 @@ export function Contact() {
             <span className="label text-accent">07</span>
             <span className="label text-sand/50">Contact</span>
           </div>
-          <img src="/logo.png" alt="Daniels" width={359} height={80} className="no-print h-5 w-auto shrink-0 sm:h-6" />
+          <img src={asset('logo.png')} alt="Daniels" width={359} height={80} className="no-print h-5 w-auto shrink-0 sm:h-6" />
         </div>
 
         <div className="mt-12 grid gap-14 lg:grid-cols-[1.3fr_1fr] lg:gap-20">

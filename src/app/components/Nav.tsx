@@ -2,6 +2,7 @@ import { Menu, Printer, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
 import { site } from '../../data/site'
+import { asset } from '../lib/asset'
 import { cx } from '../lib/cx'
 
 const links = [
@@ -50,7 +51,7 @@ export function Nav() {
           onClick={() => setOpen(false)}
         >
           <span className="inline-flex h-10 items-center rounded-[8px] bg-deep px-2.5 ring-1 ring-sand/15">
-            <img src="/logo.png" alt="" width={359} height={80} className="h-[19px] w-auto" />
+            <img src={asset('logo.png')} alt="" width={359} height={80} className="h-[19px] w-auto" />
           </span>
         </a>
 
