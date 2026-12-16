@@ -33,9 +33,11 @@ endpoint (validation only — the contact block links to email instead).
 
 https://github.com/towbeedaniels/Oluwatobi
 
-A push to `master` runs `.github/workflows/deploy-pages.yml`. The workflow
-builds with `bun run build:pages` (base path `/Oluwatobi/`) and publishes
-`dist/client` to GitHub Pages at https://towbeedaniels.github.io/Oluwatobi/.
+GitHub Pages serves the site from `docs/` on `master` at
+https://towbeedaniels.github.io/Oluwatobi/. That folder is generated; do not
+edit it by hand. To update GitHub Pages, run `bun run build:pages` (Vite base
+`/Oluwatobi/`) and commit `docs/` with the source change. GitHub Actions is
+not used because the account is locked for Actions due to a billing issue.
 
 ## Deploy with Freebuff Sites
 

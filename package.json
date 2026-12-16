@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/postbuild.mjs",
-    "build:pages": "vite build --base=/Oluwatobi/ && node scripts/postbuild.mjs",
+    "build:pages": "vite build --base=/Oluwatobi/ && node scripts/postbuild.mjs && node scripts/sync-docs.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "bun test tests"
